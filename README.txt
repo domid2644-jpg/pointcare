@@ -1,0 +1,2 @@
+PointCare – IKT TZ
+A mappa tartalmát HTTPS statikus tárhelyre kell feltölteni (pl. GitHub Pages). Az index.html legyen a gyökérben. Első megnyitás interneten, várd meg az Offline csomag készen áll üzenetet. Android Chrome: menü > Telepítés / Hozzáadás a kezdőképernyőhöz. iPhone Safari: Megosztás > Főképernyőhöz adás. Repülőgép üzemmódban indítsd újra és próbáld ki a kártyát és hangot. EN/ES/DE beépített hang; JA/TH helyi rendszerhangot igényel. Iskolai prototípus, nem hitelesített orvosi eszköz.
